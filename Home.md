@@ -26,9 +26,9 @@ This extension provides a tool to generate Env profile export file (*.aex) with 
 
 <a name="situation"></a>
 # In what situation should you install this extension?    
-* When your C/C++/Pro*C application is not built with MS Visual Studio, nor Cmake, nor any supported project file supported by a discoverer.     
+* When your C/C++/Pro*C application is not built with MS Visual Studio, nor Cmake, nor with any project file format supported by a discoverer.     
 Your are in case 5 described here : [5) Manually configure the analysis](https://doc.castsoftware.com/display/TECHNOS/C+and+Cpp+-+Packaging%2C+delivering+and+analyzing+your+source+code#CandCpp-Packaging,deliveringandanalyzingyoursourcecode-5)Manuallyconfiguretheanalysis)     
-This tool will automate the generation of C/C++ env profile, thus discharging the AIA from the tedious task of manual definition of include paths and macros inside the Env profile.    
+This tool will generate a C/C++ environement profile, thus discharging the AIA from the tedious task of manual definition of include paths and macros inside the CAST Management Studio.    
 
 The pre-requisite is listed in Source code requirements :     
 
@@ -61,6 +61,8 @@ not applicable
 
 Drill down to folder **tools**, and open the Excel workbook.        
 The instructions are documented in workbook itself.           
+Quick steps are available in `Configuration` tab.     
+Detailed steps for .aex importation in CMS are available in `Guidelines` tab.    
 
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
