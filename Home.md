@@ -96,12 +96,16 @@ none
 <a name="KnownIssues"></a>
 # Known issues
 
-- see limitations.     
+- Empty macro string --> bug. Generation will fail.    
+- Empty include path string --> bug. Generation will fail.    
+    
 
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
-- size of cells are limited to 32K characters strings.       
+- size of cells are limited to 32K characters strings. This could prevent very large include path to be generated.      
+Workaround: divite the huge string in 2 or 3 chunks shorter than the limit, and generate several env. profiles with different names.         
+
 
 <a name="RNs"></a>
 ## Release Notes
