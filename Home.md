@@ -1,0 +1,119 @@
+Welcome to the com.castsoftware.uc.cpp.env.profile.generator wiki!
+
+>Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
+The extension is published under GNU LGPL v3 open source license
+
+# Table of content
+- [Introduction](#introduction)
+- [In what situation should you install this extension?](#situation)
+- [CAST AIP versions compatibility](#AIPcompatibility)
+- [Supported DBMS servers](#SupportedDBMS)
+- [Configuration instructions](#Configuration)
+- [Operation instructions](#Operation)
+   - [Source preparation and analysis configuration instructions](#preparation)
+   - [Analysis processing](#Analysis)
+   - [Checks to be performed upon analysis](#Checks)
+- [What results can you expect?](#expect)
+   - [List of quality rules](#rules)
+- [Known issues](#KnownIssues)
+- [Limitations and potential enhancements](#Limitations)
+- [Release Notes](#RNs)
+
+<a name="introduction"></a>
+# Introduction 
+This extension provides a tool to generate Env profile export file (*.aex) with the list of explict Macros (-D parameter of compiler command line) as well as Include path (-I parameter of the same).     
+
+
+<a name="situation"></a>
+# In what situation should you install this extension?    
+* When your C/C++/Pro*C application is not built with MS Visual Studio, nor Cmake, nor any supported project file supported by a discoverer.     
+Your are in case 5 described here : [manually configure](https://doc.castsoftware.com/display/TECHNOS/C+and+Cpp+-+Packaging%2C+delivering+and+analyzing+your+source+code#CandCpp-Packaging,deliveringandanalyzingyoursourcecode-5)Manuallyconfiguretheanalysis)      
+This tool will automate the generation of C/C++ env profile, thus releaving the AIA from the tedious task of manual definition of include path and macro inside the Env profile.    
+
+The pre-requisite is listed in Source code requirements :     
+
+[C/C++ SCDI](https://doc.castsoftware.com/display/FBP/Source+Code+Delivery+Instructions#SourceCodeDeliveryInstructions-CC++) from Field Best Practices, reproduced hereafter:     
+
+`**Build log files	   **`
+
+Only in the case of non Microsoft compilers. The compiler log files will be easier to read to detect the macro used for compilation, as well as the include paths.     
+  
+
+<a name="AIPcompatibility"></a>
+# CAST AIP versions compatibility
+
+This extension is compatible with **all AIP versions from 8.3.3** and above.    
+Indeed, the .aex format did not change since inception, in AIP 6.0.0, so it should work fine with earlier versions too.         
+
+<a name="SupportedDBMS"></a>
+# Supported DBMS servers
+
+all flavors are supported.     
+
+
+<a name="Configuration"></a>
+# Configuration instructions
+
+not applicable     
+
+<a name="Operation"></a>
+# Operation instructions
+
+Drill down to folder **tools**, and open the Excel workbook.        
+The instructions are documented in workbook itself.           
+
+<a name="preparation"></a>
+## Source preparation and analysis configuration instructions
+
+not applicable     
+
+<a name="Analysis"></a>
+## Analysis processing
+
+not applicable     
+
+
+<a name="Checks"></a>
+## Checks to be performed upon analysis
+
+    
+...    
+
+<a name="expect"></a>
+# What results can you expect?
+
+not applicable     
+
+
+<a name="rules"></a>
+## List of quality rules
+
+none
+
+
+<a name="KnownIssues"></a>
+# Known issues
+
+- see limitations.     
+
+<a name="Limitations"></a>
+# Limitations and potential enhancements
+
+- size of cells are limited to 32K characters strings.       
+
+<a name="RNs"></a>
+## Release Notes
+
+## Version 1.0.0 Release Notes
+* Initial creation, onsite at customer place    
+
+## Version 1.1.0c Release Notes
+* Last private version    
+
+## Version 1.2.0 Release Notes
+* Initial publication on CAST Extend    
+
+
+
+
+
