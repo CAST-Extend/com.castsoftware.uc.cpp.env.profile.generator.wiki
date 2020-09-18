@@ -115,8 +115,10 @@ Workaround: divite the huge string in 2 or 3 chunks shorter than the limit, and 
 
 ## Version 1.1.0c Release Notes
 * Last private version    
+* Working fine on Windows 10...till July 2017 and a certain Security Update from MS...
 
 ## Version 1.2.0 Release Notes
+* Fix issue with Office Security update July 2017 : change `CreateObject(“Scriptlet.TypeLib”).Guid` to `CoCreateGuid(guid)`  
 * Initial publication on CAST Extend    
 
 
