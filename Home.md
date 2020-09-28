@@ -108,6 +108,9 @@ none
 - size of cells are limited to 32K characters strings. This could prevent very large include path to be fit in the cell.      
 Workaround: divite the huge string in 2 or 3 chunks shorter than the limit, and generate several env. profiles with different names.         
 
+- some build logs have multiple -D and -I strings. So the manual work to extract them and copy in Excel cell can be tedious. A Python script has been developped to build the strings for the AIA.   This script should be bundled soon with the Excel tool.
+
+- Furthermore, a single tool, all in Python, should merge the aforementionned Python Program and Excel macro (ported to Python) to achieve a single CLI tool.   
 
 <a name="RNs"></a>
 ## Release Notes
