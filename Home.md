@@ -54,7 +54,9 @@ all flavors are supported.
 <a name="Configuration"></a>
 # Configuration instructions
 
-not applicable     
+For version 1.2.0, the Office security update of July 2017 prevent the macro to work out-of-the-box.   
+As described in tab 'Known limitations', the AIA must apply the workaround to edit the Registry and add key `ActivationFilterOverride to 1`.    
+More details in the Excel tab.  
 
 <a name="Operation"></a>
 # Operation instructions
@@ -78,13 +80,13 @@ not applicable
 <a name="Checks"></a>
 ## Checks to be performed upon analysis
 
-    
-...    
+The C/C++ Analyzer log should be cleaner than witout macro nor include path.      
+ 
 
 <a name="expect"></a>
 # What results can you expect?
 
-not applicable     
+A cleaner analysis. Macro and include files are critial for C/C++ analysis.      
 
 
 <a name="rules"></a>
@@ -103,7 +105,7 @@ none
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
-- size of cells are limited to 32K characters strings. This could prevent very large include path to be generated.      
+- size of cells are limited to 32K characters strings. This could prevent very large include path to be fit in the cell.      
 Workaround: divite the huge string in 2 or 3 chunks shorter than the limit, and generate several env. profiles with different names.         
 
 
@@ -118,8 +120,11 @@ Workaround: divite the huge string in 2 or 3 chunks shorter than the limit, and 
 * Working fine on Windows 10...till July 2017 and a certain Security Update from MS...
 
 ## Version 1.2.0 Release Notes
-* Fix issue with Office Security update July 2017 : change `CreateObject(“Scriptlet.TypeLib”).Guid` to `CoCreateGuid(guid)`  
-* Initial publication on CAST Extend    
+* Short term fix for issue with Office Security update July 2017 : document and test the alternate workaround (Edit the Registry)    
+* Initial publication on CAST Extend   
+
+## Version 1.3.0 Release Notes (Future) 
+* Complete fix for issue with Office Security update July 2017 : change `CreateObject(“Scriptlet.TypeLib”).Guid` to `CoCreateGuid(guid)`   
 
 
 
